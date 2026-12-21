@@ -202,6 +202,6 @@ Open the notebooks from the `notebooks/` folder and run them in the order listed
 
 ## Author
 
-**Your Name**
+**Pranay Choudhary**
 
-Add your preferred contact or portfolio links here, such as LinkedIn and GitHub.
+LinkedIn: www.linkedin.com/in/pranay-choudhary-222247319
